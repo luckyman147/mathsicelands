@@ -1,0 +1,11 @@
+{
+  "build": 2,
+  "version": "1.1.0",
+  "notes": [
+    "New world: the Ice Kingdom",
+    "4 new games and 16 new levels",
+    "Meet the Ice Dragon"
+  ],
+  "apk": "math-kingdom-1.1.0.apk",
+  "sha256": "31aa49255523da9d24e8dcf75ecfe6ee9c3ecb7c75b540137b7690d7de85b1ec"
+}
