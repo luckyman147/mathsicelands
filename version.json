@@ -1,12 +1,12 @@
 {
-  "build": 4,
+  "build": 5,
   "oldest": 0,
-  "version": "1.3.0",
+  "version": "1.4.0",
   "notes": [
-    "Reminders when a level is waiting",
-    "Daily practice at an hour you choose",
-    "Turn them on or off in Settings"
+    "Clouds, flights and pop-ups between all the screens",
+    "Finish a chapter to open the next one and new worlds",
+    "Your points, stars and finished levels stay"
   ],
-  "apk": "math-kingdom-1.3.0.apk",
-  "sha256": "7061d049de170493a4c4aa0b0fa945617cc0faafc20c03f6217cb3228a47efcf"
+  "apk": "math-kingdom-1.4.0.apk",
+  "sha256": "52088d4754f68204d7c88a0fcc1d456c602204e2d040d697f2fbb58a02c2e062"
 }
