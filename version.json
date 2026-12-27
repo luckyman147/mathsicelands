@@ -1,12 +1,12 @@
 {
-  "build": 6,
+  "build": 7,
   "oldest": 0,
-  "version": "1.5.0",
+  "version": "1.6.0",
   "notes": [
-    "More beautiful worlds with new light and colours",
-    "Snow, leaves, moving water and sparkles",
-    "Choose Simple, Normal or Best graphics in Settings"
+    "The next level starts by itself",
+    "Check for updates in Settings",
+    "A message when a new version is ready"
   ],
-  "apk": "math-kingdom-1.5.0.apk",
-  "sha256": "50b32437d33efd2a0f0cef2555249ab4946c49ab682f54ed7bcb7ab72c640a5a"
+  "apk": "math-kingdom-1.6.0.apk",
+  "sha256": "7bb84c8a57d44c644cf1e5d0ed029aab5f9978d7080874da0819d4a7baee0f06"
 }
