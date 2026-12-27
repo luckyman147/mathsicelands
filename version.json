@@ -1,12 +1,12 @@
 {
-  "build": 5,
+  "build": 6,
   "oldest": 0,
-  "version": "1.4.0",
+  "version": "1.5.0",
   "notes": [
-    "Clouds, flights and pop-ups between all the screens",
-    "Finish a chapter to open the next one and new worlds",
-    "Your points, stars and finished levels stay"
+    "More beautiful worlds with new light and colours",
+    "Snow, leaves, moving water and sparkles",
+    "Choose Simple, Normal or Best graphics in Settings"
   ],
-  "apk": "math-kingdom-1.4.0.apk",
-  "sha256": "52088d4754f68204d7c88a0fcc1d456c602204e2d040d697f2fbb58a02c2e062"
+  "apk": "math-kingdom-1.5.0.apk",
+  "sha256": "50b32437d33efd2a0f0cef2555249ab4946c49ab682f54ed7bcb7ab72c640a5a"
 }
